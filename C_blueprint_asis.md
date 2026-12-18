@@ -17,7 +17,7 @@
 | ***— Linha de Interação —*** | | | | | | | | |
 | **Frontstage** (visível) | — | Sites da PF e do gov.br | Tela de login e formulário novo da PF | Tela de pagamento | Agenda na internet | Atendente confere documentos e coleta foto e digitais | Consulta na internet e e-mail de aviso | Atendente de entrega confere a identidade e entrega |
 | ***— Linha de Visibilidade —*** | | | | | | | | |
-| **Backstage** (invisível, PF) | — | PF publica os requisitos | SINPA registra o pedido e gera o protocolo | SINPA vincula o pagamento ao protocolo | Gestor do posto publica as vagas no SINPA | Consultas a SINPA, STI-MAR, AFIS e às bases eleitoral e militar. **❓ LACUNA:** quem analisa um alerta e decide | **❓ LACUNA:** quem libera o pedido e como os dados seguem. **❓ LACUNA:** como o posto recebe e confere as cadernetas | SINPA registra a entrega e cancela o não retirado após 90 dias. **❓ LACUNA:** destino do passaporte não retirado |
+| **Backstage** (invisível, PF) | — | PF publica os requisitos | SINPA registra o pedido e gera o protocolo | SINPA vincula o pagamento ao protocolo | Gestor do posto publica as vagas no SINPA | Consultas a SINPA, STI-MAR, AFIS e às bases eleitoral e militar. **❓ LACUNA:** quem analisa um alerta e decide | **❓ LACUNA (passagem de E5 para E6):** quem libera o pedido e como os dados chegam à Casa da Moeda. **❓ LACUNA (passagem de E6 para E7):** como o posto recebe e confere as cadernetas | SINPA registra a entrega e cancela o não retirado após 90 dias. **❓ LACUNA:** destino do passaporte não retirado |
 | ***— Linha de Interação Interna —*** | | | | | | | | |
 | **Processos de Suporte** (terceiros) | — | Justiça Eleitoral, Serviço Militar e Receita Federal (CPF) | Login gov.br autentica e envia CPF e nascimento | PagTesouro e bancos processam o pagamento | — | Justiça Eleitoral e Serviço Militar mantêm as bases consultadas | Casa da Moeda fabrica, personaliza e distribui a caderneta | — |
 | **⚠ Fail points** | — | ⚠ F4 pendência eleitoral, militar ou de CPF | **⚠ CRÍTICO** F2 sistema fora do ar; ⚠ F5 não consegue entrar no gov.br; ⚠ F6 site intermediário | **⚠ CRÍTICO** F2; ⚠ F6 | **⚠ CRÍTICO** F3 sem vaga ou vaga distante; **⚠ CRÍTICO** F2 | **⚠ CRÍTICO** F2; ⚠ F7 documento recusado; ⚠ F4 | **⚠ CRÍTICO** F1 falta de verba; **⚠ CRÍTICO** F2 | **⚠ CRÍTICO** F2; ⚠ F8 não retira em 90 dias |
@@ -47,12 +47,12 @@ Os três críticos foram escolhidos porque têm a evidência mais forte e travam
 
 ## Lacunas a verificar com a PF
 
-| Etapa | O que não foi encontrado |
-|---|---|
-| E5 | Quem analisa um alerta de segurança e decide sobre o pedido |
-| E5 para E6 | Quem libera o pedido e como os dados chegam à Casa da Moeda |
-| E6 para E7 | Como o posto recebe e confere as cadernetas |
-| E7 | O que acontece com o passaporte que ninguém retirou |
+| Etapa | Coluna na matriz | O que não foi encontrado |
+|---|---|---|
+| E5 | E5 | Quem analisa um alerta de segurança e decide sobre o pedido |
+| E5 para E6 | E6 | Quem libera o pedido e como os dados chegam à Casa da Moeda |
+| E6 para E7 | E6 | Como o posto recebe e confere as cadernetas |
+| E7 | E7 | O que acontece com o passaporte que ninguém retirou |
 
 ## Notas de desvio
 
