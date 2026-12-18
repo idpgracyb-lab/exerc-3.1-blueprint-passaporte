@@ -85,6 +85,8 @@ flowchart TD
 
 ## Passagens entre atores
 
+Todas as passagens têm origem e destino definidos. Em duas delas, o contrato 40/2022 entre a PF e a Casa da Moeda define quem entrega a quem, mas nenhuma fonte pública diz qual área da PF executa a tarefa. É isso que o diagrama marca como lacuna.
+
 | De | Para | O que passa | Situação |
 |---|---|---|---|
 | Cidadão | Login gov.br | Conta e senha | Conhecida |
@@ -93,6 +95,6 @@ flowchart TD
 | Gestor do posto | Cidadão, pela agenda | Vagas | Conhecida |
 | Atendente | SINPA | Documentos, foto e digitais | Conhecida |
 | Justiça Eleitoral e Serviço Militar | PF | Situação do cidadão | Conhecida |
-| PF | Casa da Moeda | Dados do pedido liberado | **Lacuna:** quem libera e como segue |
-| Casa da Moeda | Posto da PF | Cadernetas prontas | **Lacuna:** como são recebidas e conferidas |
+| PF | Casa da Moeda | Dados do pedido liberado | Prevista no contrato (integração com os sistemas da PF). **Lacuna:** qual área da PF libera o pedido e como os dados seguem |
+| Casa da Moeda | Posto da PF | Cadernetas prontas | Prevista no contrato (a Casa da Moeda distribui e entrega). **Lacuna:** quem, no posto, recebe e confere |
 | Atendente de entrega | Cidadão | Passaporte | Conhecida |
